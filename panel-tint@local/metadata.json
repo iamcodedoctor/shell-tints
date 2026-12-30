@@ -1,0 +1,8 @@
+{
+  "uuid": "panel-tint@local",
+  "name": "Panel Tint",
+  "description": "Match the top bar and optionally Ubuntu Dock to the window touching the top bar. Adjust panel contrast automatically and remove the inner border from the full-length Ubuntu Dock.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.panel-tint",
+  "version": 3
+}

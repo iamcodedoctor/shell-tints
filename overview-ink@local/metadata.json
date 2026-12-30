@@ -1,0 +1,8 @@
+{
+  "uuid": "overview-ink@local",
+  "name": "Overview Ink",
+  "description": "A #131313 Activities overview and app grid with optional fine dots.",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.overview-ink",
+  "version": 3
+}

@@ -1,0 +1,8 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.overview-ink" path="/org/gnome/shell/extensions/overview-ink/">
+    <key name="show-dots" type="b">
+      <default>true</default>
+      <summary>Show the fine dot pattern</summary>
+    </key>
+  </schema>
+</schemalist>

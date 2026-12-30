@@ -1,0 +1,8 @@
+#overviewGroup.overview-ink {
+    background-color: #131313;
+}
+
+#overviewGroup.overview-ink.ink-dots {
+    background-image: url("dots.svg");
+    background-repeat: repeat;
+}

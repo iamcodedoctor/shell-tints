@@ -1,0 +1,8 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.panel-tint" path="/org/gnome/shell/extensions/panel-tint/">
+    <key name="match-dock" type="b">
+      <default>true</default>
+      <summary>Match Ubuntu Dock to the panel color</summary>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,24 @@
+#panel.tint-dark, #panel.tint-dark .panel-button {
+    color: black;
+    text-shadow: none;
+    icon-shadow: none;
+}
+
+#panel.tint-light, #panel.tint-light .panel-button {
+    color: white;
+    text-shadow: none;
+    icon-shadow: none;
+}
+
+#panel.tint-dark .panel-button#panelActivities .workspace-dot {
+    background-color: black;
+}
+
+#panel.tint-light .panel-button#panelActivities .workspace-dot {
+    background-color: white;
+}
+
+/* Yaru adds a one-pixel inner edge to the full-length Ubuntu Dock. */
+#dashtodockContainer.extended #dash .dash-background {
+    border-width: 0 !important;
+}
