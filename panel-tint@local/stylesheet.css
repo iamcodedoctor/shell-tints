@@ -1,21 +1,30 @@
-#panel.tint-dark, #panel.tint-dark .panel-button {
-    color: black;
+/* Yaru sets the foreground directly on status icons with !important. */
+#panel.tint-dark,
+#panel.tint-dark .panel-button,
+#panel.tint-dark .system-status-icon,
+#panel.tint-dark StIcon,
+#panel.tint-dark StLabel {
+    color: black !important;
     text-shadow: none;
     icon-shadow: none;
 }
 
-#panel.tint-light, #panel.tint-light .panel-button {
-    color: white;
+#panel.tint-light,
+#panel.tint-light .panel-button,
+#panel.tint-light .system-status-icon,
+#panel.tint-light StIcon,
+#panel.tint-light StLabel {
+    color: white !important;
     text-shadow: none;
     icon-shadow: none;
 }
 
 #panel.tint-dark .panel-button#panelActivities .workspace-dot {
-    background-color: black;
+    background-color: black !important;
 }
 
 #panel.tint-light .panel-button#panelActivities .workspace-dot {
-    background-color: white;
+    background-color: white !important;
 }
 
 /* Yaru adds a one-pixel inner edge to the full-length Ubuntu Dock. */
